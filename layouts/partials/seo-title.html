@@ -1,0 +1,11 @@
+{{- $title := site.Title -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s | Independent iOS Apps and Development Notes" site.Title -}}
+{{- else if .Title -}}
+  {{- $title = printf "%s | %s" .Title site.Title -}}
+{{- end -}}
+{{- $page := partial "seo-pagination.html" . -}}
+{{- if gt $page.number 1 -}}
+  {{- $title = printf "%s | Page %d" $title $page.number -}}
+{{- end -}}
+{{- $title -}}

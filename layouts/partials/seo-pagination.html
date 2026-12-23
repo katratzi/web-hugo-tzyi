@@ -1,0 +1,11 @@
+{{- $result := dict "number" 1 "url" .Permalink -}}
+{{- if in (slice "home" "section" "term") .Kind -}}
+  {{- $pages := union .RegularPages .Sections -}}
+  {{- if .IsHome -}}
+    {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections -}}
+    {{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true" -}}
+  {{- end -}}
+  {{- $paginator := .Paginate $pages -}}
+  {{- $result = dict "number" $paginator.PageNumber "url" ($paginator.URL | absURL) -}}
+{{- end -}}
+{{- return $result -}}

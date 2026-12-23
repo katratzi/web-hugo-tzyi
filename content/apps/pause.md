@@ -1,4 +1,7 @@
 ---
+seoDescription: "Pause adds a customizable countdown and mindful messages before opening distracting websites in Safari."
+appStoreURL: "https://apps.apple.com/us/app/pause-by-tzyi/id6756827259"
+appCategory: "Utilities"
 title: "Pause by TzYi"
 weight: 20
 tags: ["ios app", "safari", "pause"]
@@ -24,7 +27,7 @@ Pause is a lightweight Safari extension that gives you a moment of reflection be
 
 From the main view, you can add websites to your pause list. Enter the domain or URL in the input field — for example, "twitter.com" or "www.reddit.com". Choose whether to match the entire domain or just the exact URL, then tap "Add Site" to add it to your paused sites list.
 
-{{< figure align=center src="/pause/pause_main.jpg" title="Add Sites to Pause" >}}
+{{< figure align=center src="/pause/pause_main.jpg" alt="Pause site list and controls for adding a site" title="Add Sites to Pause" >}}
 
 Once added, your paused sites will appear in a list below. Each entry shows whether it's matching the entire domain or an exact URL. You can remove any site by tapping the red "Remove" button on the right side of each entry.
 
@@ -32,7 +35,7 @@ Once added, your paused sites will appear in a list below. Each entry shows whet
 
 Switch to the Settings tab to customize your pause experience. Here you can adjust the global delay timer and manage your splash messages.
 
-{{< figure align=center src="/pause/pause_settings.jpg" title="Customize Your Pause Settings" >}}
+{{< figure align=center src="/pause/pause_settings.jpg" alt="Pause delay and custom message settings" title="Customize Your Pause Settings" >}}
 
 ### Global Delay
 

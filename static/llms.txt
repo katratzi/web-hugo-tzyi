@@ -1,0 +1,20 @@
+# TzYi
+
+> TzYi is Richard's independent software development site in Scotland, featuring native Apple apps and development notes.
+
+## Apps
+
+- [Moments](https://www.tzyi.dev/apps/moments/): Sort similar photos into Keep and Archive albums.
+- [Folios](https://www.tzyi.dev/apps/folios/): Organize photo collections with tags and albums.
+- [Chapters](https://www.tzyi.dev/apps/chapters/): Write novels with chapters and progress goals.
+- [Pause](https://www.tzyi.dev/apps/pause/): Add a mindful delay to distracting Safari sites.
+- [Dice](https://www.tzyi.dev/apps/dice/): Roll virtual dice and save boards.
+- [Ratings](https://www.tzyi.dev/apps/ratings/): Rate and remember things with folders and tags.
+- [Fitness](https://www.tzyi.dev/apps/fitness/): Track workouts, sets and achievements.
+
+## Resources
+
+- [About](https://www.tzyi.dev/who/about/)
+- [Development posts](https://www.tzyi.dev/posts/)
+- [Archive](https://www.tzyi.dev/archives/)
+- [Sitemap](https://www.tzyi.dev/sitemap.xml)

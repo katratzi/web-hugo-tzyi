@@ -1,0 +1,4 @@
+{{- $url := .Params.canonicalURL | default .Permalink -}}
+{{- $page := partial "seo-pagination.html" . -}}
+{{- if gt $page.number 1 -}}{{- $url = $page.url -}}{{- end -}}
+{{- $url -}}

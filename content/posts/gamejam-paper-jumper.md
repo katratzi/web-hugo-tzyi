@@ -28,7 +28,7 @@ Couple of concepts I struggled with...there is scene graph in godot but I couldn
 
 When I was setting up the one-way platforms I was duplicating the node (a StaticBody with a CollisionShape child) but I always had to set the rectangle collider with 'make unique' otherwise changing one would alter the others?  I'm not sure what's going on there at all.  Using different scenes in Godot, which work like prefabs in Unity, the shared properties made sense, this did not.
 
-![](/uploads/paper-jumper-screenshot.jpg#center)
+![Screenshot of the Paper Jumper game](/uploads/paper-jumper-screenshot.jpg#center)
 
 ## Waiting for Godot 4.0
 

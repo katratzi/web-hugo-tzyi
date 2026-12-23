@@ -1,4 +1,5 @@
 +++
+seoDescription = "Meet Richard, the independent developer behind TzYi, building native Apple apps with SwiftUI."
 title = "About Us"
 [cover]
 alt = "TzYi logo"

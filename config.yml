@@ -1,6 +1,7 @@
 baseURL: https://www.tzyi.dev
 locale: en-US
 title: TZYI
+enableRobotsTXT: true
 theme: "PaperMod"
 pluralizelisttitles: false
 outputs:
@@ -57,6 +58,7 @@ menu:
 params:
   # Required for RSS; avoids deprecated site.Author (removed in Hugo 0.156+)
   author: TzYi
+  description: "TzYi is Richard’s independent software studio in Scotland, making iOS apps and sharing notes on development."
   hideAuthor: true
   ShowBreadCrumbs: true
   # ShowShareButtons: true

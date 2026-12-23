@@ -43,4 +43,4 @@ We initially received a more red-toned version of Morrigan, and while it looked 
 
 This was the final piece that we decided to go with. We loved how different the colour piece of Morrigan turned out when compared and contrasted with Fand. The striking differences between the two give them their own distinct identity.
 
-![](/uploads/morrigan_col_fullfinal.jpg)
+![Finished colour illustration of Morrigan](/uploads/morrigan_col_fullfinal.jpg)

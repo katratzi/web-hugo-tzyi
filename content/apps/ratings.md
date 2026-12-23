@@ -1,4 +1,7 @@
 ---
+seoDescription: "Rate and remember movies, snacks, trips and more with folders, notes, tags and iCloud sync."
+appStoreURL: "https://apps.apple.com/us/app/ratings-by-tzyi/id6476983201"
+appCategory: "Lifestyle"
 title: "Ratings by TzYi"
 weight: 50
 tags: ["ios app", "swiftui"]
@@ -21,7 +24,7 @@ A wee wonderful app for rating and remembering anything — movies, snacks, trip
 
 **Tags -** These can be added simply be seperating them with spaces. For example <tt>"movie scifi spielberg"</tt> would create three tags that you can filter by in the main ratings list.
 
-{{< figure align=center src="/ratings/app_screens.jpg" title="iOS screenshots with both light and dark mode." >}}
+{{< figure align=center src="/ratings/app_screens.jpg" alt="Ratings app screens in light and dark appearance" title="iOS screenshots with both light and dark mode." >}}
 
 **Personalise -** Don't like the default range? No problem, go to settings (gear icon) and you can alter the prefered range and add a decimal. Changing the range doesn't alter the rating values.
 

@@ -1,4 +1,8 @@
 ---
+appOperatingSystem: "iOS, iPadOS, macOS"
+seoDescription: "Organize photo collections into albums with tags, filtering and iCloud sync on Apple devices."
+appStoreURL: "https://apps.apple.com/us/app/folios-by-tzyi/id6758107784"
+appCategory: "Photo & Video"
 title: "Folios by TzYi"
 weight: 11
 tags: ["ios app", "swiftui", "folios"]
@@ -19,7 +23,7 @@ A wee wonderful app designed to organize and curate your photo collections with 
 
 Start by creating your first album from the main library view. Simply tap the plus button and give your album a name. Albums are your primary way of organizing photos - think of them as your curated collections. You can create as many albums as you need, whether for projects, trips, inspiration boards, or any other collection you want to keep together.
 
-{{< figure align=center src="/folios/1_albums.jpg" title="Albums View - Your main library" >}}
+{{< figure align=center src="/folios/1_albums.jpg" alt="Folios album library in a masonry layout" title="Albums View - Your main library" >}}
 
 ### 2) Add Photos
 
@@ -27,14 +31,14 @@ Once inside an album, tap 'Edit' to enter edit mode where you can add photos fro
 
 Double-tap any photo to mark it as a favourite - these special photos can be quickly accessed later from the dedicated Favourites view.
 
-{{< figure align=center src="/folios/2_tags.jpg" title="Beautiful layout with tag-based sorting." >}}
+{{< figure align=center src="/folios/2_tags.jpg" alt="Photo collection filtered using tags" title="Beautiful layout with tag-based sorting." >}}
 
 ### 3) Powerful Tagging System
 
 One neat feature is the flexible tagging system. You can tag individual photos or entire albums with custom tags. In the sidebar, you'll see all your tags listed - simply tap any tag to filter your view to only photos with that tag. You can select multiple tags to create AND filters (photos must have all selected tags to appear).
 
 
-{{< figure align=center src="/folios/3_tag_albums.jpg" title="Organise with tag albums" >}}
+{{< figure align=center src="/folios/3_tag_albums.jpg" alt="Tag albums in the Folios sidebar" title="Organise with tag albums" >}}
 
 **Tag Albums** are dynamic collections that automatically show photos matching specific tags. Create a Tag Album by tapping the plus button and selecting 'New Tag Album'. Choose which tags to include, and the Tag Album will always display photos that have all those tags, no matter which album they're stored in. It's perfect for cross-cutting views like "Summer + Beach" or "Portfolio + Completed".
 

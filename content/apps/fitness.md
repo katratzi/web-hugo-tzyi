@@ -1,4 +1,7 @@
 +++
+seoDescription = "Track gym exercises, sets, routines, rest timers and workout achievements with Fitness by TzYi."
+appStoreURL = "https://apps.apple.com/us/app/fitness-by-tzyi/id6473851299"
+appCategory = "Health & Fitness"
 title = "Fitness by TzYi"
 weight = 60
 tags = ["ios app", "swiftui", "fitness"]

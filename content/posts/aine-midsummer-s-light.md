@@ -53,4 +53,4 @@ Happy with how the initial background turned out, we decided to press forward an
 
 With our trio of goddesses standing ready, we’re excited to continue showing you more of what we’ve been working on! Please keep your eyes peeled for more content as we continue our wee adventure in making a Celtic strategy game!
 
-![](/uploads/aine_preview.jpg)
+![Preview of the Áine illustration](/uploads/aine_preview.jpg)

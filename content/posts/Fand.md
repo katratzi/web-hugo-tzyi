@@ -53,6 +53,6 @@ As we went through the process, we worked with our artist to make small alterati
 
 This was the final piece that we decided to go with. After some final touch-ups and linework we were done!
 
-![](/uploads/fand_final.jpg#center)
+![Final colour illustration of Fand](/uploads/fand_final.jpg#center)
 
-![](/uploads/fand_present.jpg#center)
+![Fand illustration presented as a finished piece](/uploads/fand_present.jpg#center)

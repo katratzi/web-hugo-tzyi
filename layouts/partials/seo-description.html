@@ -1,0 +1,15 @@
+{{- $description := .Params.seoDescription | default .Description -}}
+{{- if not $description -}}
+  {{- if .IsHome -}}
+    {{- $description = site.Params.description -}}
+  {{- else if .IsPage -}}
+    {{- $description = .Summary | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 160 -}}
+  {{- else -}}
+    {{- $description = printf "Browse %s from %s." .Title site.Title -}}
+  {{- end -}}
+{{- end -}}
+{{- $page := partial "seo-pagination.html" . -}}
+{{- if gt $page.number 1 -}}
+  {{- $description = printf "%s Page %d." $description $page.number -}}
+{{- end -}}
+{{- $description | plainify | htmlUnescape | strings.TrimSpace -}}

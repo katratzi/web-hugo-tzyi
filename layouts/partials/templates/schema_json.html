@@ -1,0 +1,22 @@
+{{- $personID := printf "%s#developer" site.Home.Permalink -}}
+{{- $websiteID := printf "%s#website" site.Home.Permalink -}}
+{{- $person := dict "@type" "Person" "@id" $personID "name" "TzYi" "alternateName" "Richard" "url" (absURL "who/about/") -}}
+{{- $sameAs := slice -}}
+{{- range site.Params.socialIcons -}}
+  {{- if ne .name "rss" -}}
+    {{- $sameAs = $sameAs | append .url -}}
+  {{- end -}}
+{{- end -}}
+{{- $person = merge $person (dict "sameAs" $sameAs) -}}
+{{- $website := dict "@type" "WebSite" "@id" $websiteID "name" site.Title "url" site.Home.Permalink "description" site.Params.description "publisher" (dict "@id" $personID) -}}
+{{- $pageURL := partial "seo-url.html" . -}}
+{{- $page := dict "@type" "WebPage" "@id" (printf "%s#webpage" $pageURL) "url" $pageURL "name" .Title "description" (partial "seo-description.html" .) "isPartOf" (dict "@id" $websiteID) -}}
+{{- $graph := slice $website $person $page -}}
+{{- if and .IsPage .Params.appStoreURL -}}
+  {{- $app := dict "@type" "SoftwareApplication" "@id" (printf "%s#app" .Permalink) "name" (strings.TrimSuffix " by TzYi" .Title) "description" (partial "seo-description.html" .) "url" .Permalink "downloadUrl" .Params.appStoreURL "applicationCategory" .Params.appCategory "operatingSystem" (.Params.appOperatingSystem | default "iOS") "author" (dict "@id" $personID) -}}
+  {{- with .Params.cover.image -}}
+    {{- $app = merge $app (dict "image" (absURL .)) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $app -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

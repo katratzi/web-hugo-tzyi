@@ -20,7 +20,7 @@ So how do you go about generating maps?  If you search in google there are a num
 
 It's a fairly simple algorithm and produces some pretty nice landmasses.  In cellular automata a cell can either be on or off, often refered to as *alive* or *dead*.  When counting neighbours it refers to all the cells that surround that particular one, and in this case we count those that are alive. 
 
-![](/uploads/cellular-chance-to-start-alive.gif#center)
+![Cellular terrain generation with initial live cell probability](/uploads/cellular-chance-to-start-alive.gif#center)
 
 - Create a grid of cells of the desired size
 - For each cell in the grid, it has a '%' chance to start *alive*.
@@ -31,7 +31,7 @@ It's a fairly simple algorithm and produces some pretty nice landmasses.  In cel
 
 Each time you run the simulation step it starts to form the land masses themselves and eliminate some of the rougher edges resulting a massive set of nice maps to play on.
 
-![](/uploads/cellular-tweaking-values.gif#center)
+![Cellular terrain changing as generation values are adjusted](/uploads/cellular-tweaking-values.gif#center)
 
 ## Unity Editor Tools
 

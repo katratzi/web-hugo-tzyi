@@ -1,4 +1,5 @@
 +++
+seoDescription = "Privacy policy for TzYi apps: no data is collected from your use of the app."
 title = "Privacy Policy"
 weight = 999
 [cover]

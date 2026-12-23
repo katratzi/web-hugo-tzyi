@@ -1,0 +1,27 @@
+{{- $description := partial "seo-description.html" . -}}
+{{- $title := partial "seo-title.html" . -}}
+{{- $url := partial "seo-url.html" . -}}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ $url }}">
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="{{ if .Params.cover.image }}summary_large_image{{ else }}summary{{ end }}">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+{{- with .Params.cover.image }}
+  {{- $image := absURL . }}
+  <meta property="og:image" content="{{ $image }}">
+  <meta name="twitter:image" content="{{ $image }}">
+  {{- with $.Params.cover.alt }}
+  <meta property="og:image:alt" content="{{ . }}">
+  <meta name="twitter:image:alt" content="{{ . }}">
+  {{- end }}
+{{- end }}
+{{- if .IsPage }}
+<meta property="article:section" content="{{ .Section }}">
+{{- with .PublishDate }}
+<meta property="article:published_time" content="{{ .Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+{{- end }}

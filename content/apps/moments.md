@@ -1,4 +1,7 @@
 ---
+seoDescription: "Sort similar photos into Keep and Archive albums directly in Apple Photos on iPhone and iPad."
+appStoreURL: "https://apps.apple.com/us/app/moments-by-tzyi/id6794022265"
+appCategory: "Photo & Video"
 title: "Moments by TzYi"
 weight: 10
 tags: ["ios app", "swiftui", "moments"]
@@ -31,7 +34,7 @@ Start by creating a new Moment and choosing a photo around the middle of the occ
 You can adjust the start and end photos as needed or choose the range manually if you prefer. Give your Moment a name, such as "Weekend in Edinburgh" and two albums will be created in Apple Photos (normal and archive) for the photos to be sorted into.  
 
 <!-- Screenshot: the setup flow showing the chosen anchor photo and suggested start and end photos. -->
-{{< figure align=center src="/moments/anchor photo.jpg" title="Choose a photo and find the rest of the moment" >}}
+{{< figure align=center src="/moments/anchor photo.jpg" alt="Anchor photo selection for a new Moment" title="Choose a photo and find the rest of the moment" >}}
 
 ### 2) Find Your Piles
 
@@ -42,7 +45,7 @@ If the piles feel too broad or too small, open the Grouping controls. Experiment
 Photos that don't match another pile appear in "Ungrouped photos", so you can review those too. Larger Moments are prepared in smaller batches, letting you work through a little at a time.
 
 <!-- Screenshot: several piles with recognisable groups of similar photos, alongside the Grouping controls on iPad. -->
-{{< figure align=center src="/moments/grouped.jpg" title="Related photos, ready to sort pile by pile" >}}
+{{< figure align=center src="/moments/grouped.jpg" alt="Similar photos grouped into piles in Moments" title="Related photos, ready to sort pile by pile" >}}
 
 ### 3) Sort Your Photos
 
@@ -58,7 +61,7 @@ Changed your mind? Tap a photo in the top row to move it back to "Will Archive",
 Once you've picked your keeps, tap the pile's progress circle to mark the remaining unsorted photos as Archive. Simply appearing in "Will Archive" doesn't change a photo in Apple Photos — it still needs an Archive decision before it will be synced.
 
 <!-- Screenshot: an open pile with a few Keep photos above and alternate shots in Will Archive below. Include the Keep / Delete / Ignore selector and progress circle. -->
-{{< figure align=center src="/moments/sorting.jpg" title="Keep your favourites and archive the extras" >}}
+{{< figure align=center src="/moments/sorting.jpg" alt="Photo sorting view with Keep, Delete and Ignore choices" title="Keep your favourites and archive the extras" >}}
 
 ### 4) Get a Little Help
 
@@ -67,7 +70,7 @@ Use **Suggest Keeps** if you'd like a starting point. Moments tries it's best to
 For a closer look, open the slideshow. Browse larger versions of the photos and make your sorting choices there too.
 
 <!-- Screenshot: the slideshow displaying a portrait or scene, with its sorting controls visible. -->
-{{< figure align=center src="/moments/slideshow.jpg" title="Take a closer look before choosing" >}}
+{{< figure align=center src="/moments/slideshow.jpg" alt="Full screen slideshow for reviewing photos" title="Take a closer look before choosing" >}}
 
 ### 5) Sync to Apple Photos
 
@@ -78,7 +81,7 @@ Archiving doesn't hide photos from your library or free up storage. It gives the
 Deletion is separate. Marking a photo Delete doesn't remove it immediately, and syncing doesn't delete it either. Use **Delete Photos** and confirm when you're ready; those photos move to Recently Deleted in Apple Photos so if you make a mistake you can still get it back.
 
 <!-- Screenshot: the summary showing Keep / Archive / Delete / Ignore counts, progress, album destinations, and Sync to Photos. -->
-{{< figure align=center src="/moments/albums.jpg" title="Save your sorting to albums in Apple Photos" >}}
+{{< figure align=center src="/moments/albums.jpg" alt="Moment summary and sync controls for Apple Photos" title="Save your sorting to albums in Apple Photos" >}}
 
 ## A Few Handy Tips
 
